@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "timestamp": "2026-06-24T20:38:07.060888",
+      "tier": "harmonic_shift",
+      "category": "system_memory",
+      "message": "Could not check WSL memory: [Errno 2] No such file or directory: '/proc/meminfo'",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-06-24T20:38:07.074092",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.21 is unreachable",
+      "details": {
+        "host": "192.168.1.21"
+      },
+      "causation_id": "fn-20260624203807-0"
+    },
+    {
+      "timestamp": "2026-06-24T20:38:07.085310",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.1 is unreachable",
+      "details": {
+        "host": "192.168.1.1"
+      },
+      "causation_id": "fn-20260624203807-1"
+    },
+    {
+      "timestamp": "2026-06-24T20:38:07.106794",
+      "tier": "resonance",
+      "category": "home_assistant",
+      "message": "HA monitoring disabled (no valid token)",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-06-24T20:44:46.431096",
+      "tier": "harmonic_shift",
+      "category": "system_memory",
+      "message": "Could not check WSL memory: [Errno 2] No such file or directory: '/proc/meminfo'",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-06-24T20:44:46.441187",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.21 is unreachable",
+      "details": {
+        "host": "192.168.1.21"
+      },
+      "causation_id": "fn-20260624204446-2"
+    },
+    {
+      "timestamp": "2026-06-24T20:44:46.464756",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.1 is unreachable",
+      "details": {
+        "host": "192.168.1.1"
+      },
+      "causation_id": "fn-20260624204446-3"
+    },
+    {
+      "timestamp": "2026-06-24T20:44:46.488756",
+      "tier": "resonance",
+      "category": "home_assistant",
+      "message": "HA monitoring disabled (no valid token)",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-06-24T20:44:46.499059",
+      "tier": "resonance",
+      "category": "github",
+      "message": "GitHub checks skipped (run 2, next at 8)",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-06-24T20:46:50.680894",
+      "tier": "foundation",
+      "category": "api_test",
+      "message": "Verification",
+      "details": {},
+      "causation_id": "fn-20260624204650-4"
+    },
+    {
+      "timestamp": "2026-06-24T20:55:15.796442",
+      "tier": "harmonic_shift",
+      "category": "system_memory",
+      "message": "Could not check WSL memory: [Errno 2] No such file or directory: '/proc/meminfo'",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-06-24T20:55:15.817447",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.21 is unreachable",
+      "details": {
+        "host": "192.168.1.21"
+      },
+      "causation_id": "fn-20260624205515-5"
+    },
+    {
+      "timestamp": "2026-06-24T20:55:15.852799",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.1 is unreachable",
+      "details": {
+        "host": "192.168.1.1"
+      },
+      "causation_id": "fn-20260624205515-6"
+    },
+    {
+      "timestamp": "2026-06-24T20:55:15.889432",
+      "tier": "resonance",
+      "category": "home_assistant",
+      "message": "HA monitoring disabled (no valid token)",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-06-24T20:55:15.912950",
+      "tier": "resonance",
+      "category": "github",
+      "message": "GitHub checks skipped (run 3, next at 7)",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-06-24T20:57:07.550607",
+      "tier": "foundation",
+      "category": "test",
+      "message": "API verification",
+      "details": {},
+      "causation_id": "fn-20260624205707-7"
+    },
+    {
+      "timestamp": "2026-06-24T21:00:02.483771",
+      "tier": "foundation",
+      "category": "test",
+      "message": "API verification",
+      "details": {},
+      "causation_id": "fn-20260624210002-8"
+    },
+    {
+      "timestamp": "2026-06-24T21:03:28.806005",
+      "tier": "foundation",
+      "category": "test",
+      "message": "API verification",
+      "details": {},
+      "causation_id": "fn-20260624210328-9"
+    },
+    {
+      "timestamp": "2026-06-24T21:13:51.411587",
+      "tier": "foundation",
+      "category": "test",
+      "message": "API verification",
+      "details": {},
+      "causation_id": "fn-20260624211351-10"
+    }
+  ],
+  "disk_history": [],
+  "memory_history": [],
+  "last_check": "2026-06-24T21:13:51.411587",
+  "run_counter": 3
+}

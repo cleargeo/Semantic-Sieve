@@ -1,0 +1,170 @@
+{
+  "version": "1.0",
+  "created": "2026-06-24T20:38:07.074536",
+  "resolution_policy": {
+    "foundation_ttl_seconds": 300,
+    "auto_resolve_on_clear": true
+  },
+  "events": [
+    {
+      "id": "fn-20260624203807-0",
+      "timestamp": "2026-06-24T20:38:07.074562",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.21 is unreachable",
+      "details": {
+        "host": "192.168.1.21"
+      },
+      "resolved": true,
+      "resolved_at": "2026-06-24T20:55:15.961251",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624203807-1",
+      "timestamp": "2026-06-24T20:38:07.096370",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.1 is unreachable",
+      "details": {
+        "host": "192.168.1.1"
+      },
+      "resolved": true,
+      "resolved_at": "2026-06-24T20:55:15.961251",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624204446-2",
+      "timestamp": "2026-06-24T20:44:46.452466",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.21 is unreachable",
+      "details": {
+        "host": "192.168.1.21"
+      },
+      "resolved": true,
+      "resolved_at": "2026-06-24T20:55:15.961251",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624204446-3",
+      "timestamp": "2026-06-24T20:44:46.477111",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.1 is unreachable",
+      "details": {
+        "host": "192.168.1.1"
+      },
+      "resolved": true,
+      "resolved_at": "2026-06-24T20:55:15.961251",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624204650-4",
+      "timestamp": "2026-06-24T20:46:50.692937",
+      "tier": "foundation",
+      "category": "api_test",
+      "message": "Verification",
+      "details": {},
+      "resolved": true,
+      "resolved_at": "2026-06-24T20:55:15.961251",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624205515-5",
+      "timestamp": "2026-06-24T20:55:15.834288",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.21 is unreachable",
+      "details": {
+        "host": "192.168.1.21"
+      },
+      "resolved": true,
+      "resolved_at": "2026-06-24T22:36:32.321684",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624205515-6",
+      "timestamp": "2026-06-24T20:55:15.870524",
+      "tier": "foundation",
+      "category": "network",
+      "message": "Host 192.168.1.1 is unreachable",
+      "details": {
+        "host": "192.168.1.1"
+      },
+      "resolved": true,
+      "resolved_at": "2026-06-24T22:36:32.321684",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624205707-7",
+      "timestamp": "2026-06-24T20:57:07.551458",
+      "tier": "foundation",
+      "category": "test",
+      "message": "API verification",
+      "details": {},
+      "resolved": true,
+      "resolved_at": "2026-06-24T22:36:32.321684",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624210002-8",
+      "timestamp": "2026-06-24T21:00:02.484571",
+      "tier": "foundation",
+      "category": "test",
+      "message": "API verification",
+      "details": {},
+      "resolved": true,
+      "resolved_at": "2026-06-24T22:36:32.321684",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624210328-9",
+      "timestamp": "2026-06-24T21:03:28.806803",
+      "tier": "foundation",
+      "category": "test",
+      "message": "API verification",
+      "details": {},
+      "resolved": true,
+      "resolved_at": "2026-06-24T22:36:32.321684",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    },
+    {
+      "id": "fn-20260624211351-10",
+      "timestamp": "2026-06-24T21:13:51.423276",
+      "tier": "foundation",
+      "category": "test",
+      "message": "API verification",
+      "details": {},
+      "resolved": true,
+      "resolved_at": "2026-06-24T22:36:32.321684",
+      "ttl_seconds": 300,
+      "source_checks": [],
+      "auto_resolved": true
+    }
+  ],
+  "stats": {
+    "total": 11,
+    "resolved": 11,
+    "unresolved": 0
+  }
+}
