@@ -1,57 +1,38 @@
 # Semantic Sieve Engine v1.1
 
-## What it is
+> Three-tier monitoring and alerting: Resonance (silent), Harmonic Shift
+> (awareness), Foundation (immediate engagement).
 
-A priority-based event routing and monitoring system for HermIt categorizes events into three- **Resonance** (silent, self-healing baseline)
-- **Harmonic Shift** (strategic trends, no notification)
-- **Foundation** (critical anomalies requiring your attention)
+## Quick Start
+
+```bash
+pip install pyyaml flask
+python api_sieve.py --port 5001
+```
+
+Then visit `http://localhost:5001/api/v1/health`.
 
 ## Architecture
 
-```
-Monitored Resources -> Sieve Engine -> Tier Router -> Delivery
-                                                     |
-                                                     v
-                                              causatio_state.json  (Foundation events only)
-                                                     |
-                                                     v
-                                              --resolve <id> -> resolved
-                                              TTL auto-resolve after 300s
-```
+Events are routed into three tiers:
+- **Resonance**: Self-healing operations, routine handshakes. No notification.
+- **Harmonic Shift**: Significant trends, new patterns. Logged to digest.
+- **Foundation**: Critical anomalies requiring immediate action. Alerted.
 
-## Commands
+## API Endpoints
 
-| Command | Description |
-|---------|-------------|
-| (none) | Run all checks, show Foundation alerts |
-| --check-foundation | Show current Foundation alerts |
-| --check-harmonic | Show harmonic shift digest |
-| --report [foundation\|harmonic\|all] | Full tier report |
-| --recent-foundation | Unresolved Foundation events (last 24h) |
-| --resolve <event_id> | Mark as resolved |
-| --event <json> | Inject manual event |
-| --full | Full check across all tiers |
-| --audit | Causation state audit |
-| --reset-state | Reset all state files |
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| /api/v1/health | GET | Service status |
+| /api/v1/check | GET | Run all checks |
+| /api/v1/check/foundation | GET | Foundation alerts only |
+| /api/v1/recent/foundation | GET | Unresolved Foundation events (24h TTL) |
+| /api/v1/event | POST | Inject event (JSON: tier, category, message) |
+| /api/v1/resolve | POST | Mark event resolved (JSON: id) |
+| /api/v1/audit | GET | Causation state audit |
+| /api/v1/reset | POST | Reset all state |
 
-## Files
+## Contributing
 
-- ~/.hermes/scripts/semantic_sieve/sieve_engine.py (main engine)
-- ~/.hermes/scripts/semantic_sieve/config.yaml (configuration)
-- ~/.hermes/scripts/semantic_sieve/causation_state.json (Foundation event DB)
-- ~/.hermes/scripts/semantic_sieve/sieve_state.json (health check state)
-- ~/.hermes/logs/resonance.log (Tier 1 log)
-- ~/.hermes/logs/foundation_critical.log (Tier 3 log)
-- ~/.hermes/logs/harmonic_digest.md (Tier 2 digest)
-
-## Monitoring Targets
-
-- WSL memory (/proc/meminfo)
-- Windows C: disk (wmic via cmd.exe)
-- Network hosts (ping)
-- GitHub repos (gh api, every ~2.5 hours, via cmd.exe)
-- Home Assistant (disabled pending HA token)
-
-## Resolution Policy
-
-Foundation events auto-resolve 300s (5 min) after creation if not re-triggered.
+Follow the Half-Shekel Protocol: each contributor gives their "half" by
+testing, documenting, and reporting. Truth, when applied, is self-authenticating.
